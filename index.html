@@ -63,14 +63,14 @@ button:hover {
 
 <body>
 
-<h1>A LITTLE BOUQUET</h1>
+<h1>Bouquet fraîchement cueilli sur internet pour toi</h1>
 
 <div id="scene">
     <canvas id="bouquet"></canvas>
 </div>
 
 <button onclick="window.location.href='surprise.html'">
-    Open your surprise
+    Suivant
 </button>
 
 <script>
@@ -602,7 +602,7 @@ function render(t) {
     }
 
     // Texte sous le bouquet
-    const message="for you";
+    const message="Fleur numérique (c'est ça le futur mon pote)";
     const mrow=rows-2;
     const start=Math.max(0,Math.floor((cols-message.length)/2));
     const shift=Math.floor(t*6);
