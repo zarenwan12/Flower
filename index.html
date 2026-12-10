@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You ♥</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: #100e16;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-family: Georgia, serif;
+            overflow: hidden;
+        }
+
+        h1 {
+            font-weight: normal;
+            font-size: 2rem;
+            margin-bottom: 30px;
+            color: #f5c6d6;
+        }
+
+        #bouquet {
+            white-space: pre;
+            font-family: monospace;
+            font-size: clamp(5px, 1.1vw, 11px);
+            line-height: 1;
+            text-align: center;
+            color: #f5b6d2;
+        }
+
+        button {
+            margin-top: 35px;
+            padding: 13px 30px;
+            border: 1px solid #e8a9c1;
+            border-radius: 30px;
+            background: transparent;
+            color: #f5c6d6;
+            font-size: 15px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #e8a9c1;
+            color: #100e16;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>A little something for you ♥</h1>
+
+    <div id="bouquet">Loading...</div>
+
+    <button onclick="window.location.href='surprise.html'">
+        Découvrir ♡
+    </button>
+
+    <script>
+        const bouquet = document.getElementById("bouquet");
+
+        bouquet.textContent = `
+             .-.
+          .-(   )-.
+         (  .-.-.  )
+          '-(   )-'
+             |
+          \\  |  /
+           \\ | /
+            \\|/
+             |
+            / \\
+           /   \\
+        `;
+
+    </script>
+
+</body>
+</html>
